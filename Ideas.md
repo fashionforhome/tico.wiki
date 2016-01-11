@@ -1,4 +1,4 @@
-To keep track of ideas, postponed features and nice-to-have features for Minventar.
+To keep track of ideas, postponed features and nice-to-have features for TiCo.
 
 Title| Idea
 ----|-----
