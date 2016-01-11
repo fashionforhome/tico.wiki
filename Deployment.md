@@ -22,6 +22,7 @@ The printer you want to use have to be installed over cups, and has to be usable
 
 ### Build the tool:
 to build the tool you have to run:
+
 `composer install`
 
 `gulp`
