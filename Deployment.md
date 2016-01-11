@@ -13,8 +13,7 @@ To deploy "TiCo" you will need a web server and a few other things:
 
 ####Configure the Jira API:
 You have to fill your login credentials in the .env file as:
-JIRA_USERNAME=ticketprinter
-JIRA_PASSWORD=31885874de4c9283fd1843b2ea242a59
+JIRA_USERNAME=
 
 Also you have to adjust the config/jira.php config file, to be more precisely you have to adjust the basUrl to your RestAPI URL e.g.: 'baseUrl' => 'https://yourJira.jira.com/rest/api/2/issue/',
 
