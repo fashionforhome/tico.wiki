@@ -1,0 +1,1 @@
+To use another software instead of Jira you have to build a new adapter and parser, and you have to exchange the JiraAdapter in the indexController.php
