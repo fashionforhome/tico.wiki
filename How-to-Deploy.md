@@ -34,16 +34,45 @@ For the rest some manual work has to be done. Use the terminal of your server an
     sudo apt-get install apache2 php5 php5-curl php5-sqlite fop
     sudo npm -g install bower
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
-    
-    
-
+ 
 ### Build the tool:
-to build the tool you have to run:
-cd [your_project_folder]
+To build the tool you have to run:
 
+    cd [your_project_folder]
+    composer install
+    npm install
+    bower install
+    gulp
+    php artisan key:generate
+    touch storage/database.sqlite
+    sudo chown -R root:www-data [your_project_folder]
+    sudo chmod -R 775 storage
+    php artisan migrate
+    
+### Configure the apache virtual host
+Now you have to edit your virtual host configuration with your favourite editor at _/etc/apache2/sites-available/000-default.conf_. It should look like the following:
+    
+    <VirtualHost *:80>
+    
+            ServerName [your_server_name]
+            DocumentRoot [your_project_folder]/public
+    
+            <Directory />
+                    Options FollowSymLinks
+                    AllowOverride None
+            </Directory>
+            <Directory [your_project_folder]>
+                    AllowOverride All
+            </Directory>
+    
+            ErrorLog ${APACHE_LOG_DIR}/error.log
+            LogLevel warn
+            CustomLog ${APACHE_LOG_DIR}/access.log combined
+            
+    </VirtualHost>
 
-`composer install`
+At last enable the rewrite module and restart apache:
 
-`bower install`
-
-`gulp`
+    sudo a2enmod rewrite
+    sudo service apache2 restart
+    
