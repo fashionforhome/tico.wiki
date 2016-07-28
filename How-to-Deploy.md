@@ -21,8 +21,7 @@ JIRA_PASSWORD=--JiraPassword--
 FOP_PATH=--Path to your FOP file--
 
 
-Also you have to create the _config/jira.php_ config file. Therefor you 
-copy or rename the _config/jira.php.example_ file.
+Also you have to create the _config/jira.php_ config file. Therefor you copy or rename the _config/jira.php.example_ file.
 
     cp config/jira.php.example config/jira.php
     
@@ -30,8 +29,7 @@ Then you open this file with your favourite editor.
 
     vi config/jira.php
     
-Now change the basUrl to your RestAPI URL e.g.: 'baseUrl' => 
-'https://yourJira.atlassian.net/rest/api/2/issue/'.
+Now change the basUrl to your RestAPI URL e.g.: 'baseUrl' => 'https://yourJira.atlassian.net/rest/api/2/issue/'.
 
 ####Configure the printer:
 The printer you want to use have to be installed over cups, and has to be usable as a printer queue. The standard name for the queue is "ticketprinter", but in can be adjusted in the config/printer.php e.g.: 'printerName' => 'ticketprinter'
