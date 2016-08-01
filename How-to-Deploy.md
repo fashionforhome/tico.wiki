@@ -8,8 +8,8 @@ To deploy "TiCo" you will need a web server and a few other things:
 4. [CUPS](https://de.wikipedia.org/wiki/Common_Unix_Printing_System)
 5. [Composer](https://getcomposer.org/)
 6. [Jira](https://de.atlassian.com/software/jira)
-7. [gulpt] (http://gulpjs.com/)
-7. [bower] (http://bower.io/)
+7. [gulp] (http://gulpjs.com/)
+8. [bower] (http://bower.io/)
 
 ####Configure the Jira API:
 You have to fill your login credentials in the .env file as:
