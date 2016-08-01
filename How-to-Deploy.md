@@ -39,7 +39,7 @@ The printer you want to use have to be installed over cups, and has to be usable
 You can use the [SiSa-Project](https://bitbucket.org/Rebel-L/sisa) to install NodeJS, PHP5-CLI and Composer. Therefor you need [chef-solo](https://docs.chef.io/chef_solo.html). You find an example configuration in the [Vagrant](https://github.com/fashionforhome/tico/blob/master/Vagrantfile)-File of this repository.  
 For the rest some manual work has to be done. Use the terminal of your server and run the following commands:
 
-    sudo apt-get install apache2 php5 php5-curl php5-sqlite fop
+    sudo apt-get install apache2 php5 php5-curl php5-sqlite php5-xsl fop
     sudo npm -g install bower
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
  
