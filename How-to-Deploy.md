@@ -30,6 +30,14 @@ Then you open this file with your favourite editor.
     vi config/jira.php
     
 Now change the basUrl to your RestAPI URL e.g.: 'baseUrl' => 'https://yourJira.atlassian.net/rest/api/2/issue/'.
+Optional you can also setup the custom fields. Custom fields in Jira are fields which are set individual on every Jira installation. _Tico_ supports the following information to be printed:
+
+* devTeam
+* epic
+* sprintName
+* storyPoints
+
+Just map your custom field from Jira (e.g. customfield_10300) to the corresponding information.
 
 ####Configure the printer:
 The printer you want to use have to be installed over cups, and has to be usable as a printer queue. The standard name for the queue is "ticketprinter", but in can be adjusted in the config/printer.php e.g.: 'printerName' => 'ticketprinter'
