@@ -50,6 +50,15 @@ For the rest some manual work has to be done. Use the terminal of your server an
     sudo apt-get install apache2 php5 php5-curl php5-sqlite php5-xsl fop
     sudo npm -g install bower
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
+
+ATTENTION: if you use rebel-l/sisa server setup then do the following:
+    git clone https://github.com/fashionforhome/tico.git [your_project_folder]
+    cd [your_project_folder]
+    composer install
+
+    ssh [your vm]
+    sudo apt-get install php5.6-curl php5.6-sqlite php5.6-xsl php5.6-mbstring fop
+    sudo npm -g install bower
  
 ### Build the tool:
 To build the tool you have to run:
