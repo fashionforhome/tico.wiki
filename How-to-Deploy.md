@@ -52,6 +52,7 @@ For the rest some manual work has to be done. Use the terminal of your server an
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
 
 ATTENTION: if you use rebel-l/sisa server setup then do the following:
+    
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
     cd [your_project_folder]
     composer install
