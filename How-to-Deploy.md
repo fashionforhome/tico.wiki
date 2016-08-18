@@ -56,6 +56,7 @@ ATTENTION: if you use rebel-l/sisa server setup then do the following:
     git clone https://github.com/fashionforhome/tico.git [your_project_folder]
     cd [your_project_folder]
     composer install
+    vagrant up
 
     ssh [your vm]
     sudo apt-get install php5.6-curl php5.6-sqlite php5.6-xsl php5.6-mbstring fop
